@@ -7,11 +7,11 @@ services:
     ports:
       - "8080:8080"
     volumes:
-      # Mount your media folder - adjust path as needed
-      - /mnt/media:/media/tv
+      # Option 1: Local folder (for testing)
+      - ./downloads:/media/video
+      # Option 2: Pre-mounted SMB share (uncomment when ready)
+      # - /mnt/video:/media/video
     environment:
-      - DOWNLOAD_PATH=/media/tv
+      - DOWNLOAD_PATH=/media/video
       - DEFAULT_QUALITY=best
-      # Uncomment and set for TV4 premium content
-      # - TV4_TOKEN=your-token-here
     restart: unless-stopped

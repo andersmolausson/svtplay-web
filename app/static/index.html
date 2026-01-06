@@ -33,7 +33,8 @@
                             type="text"
                             id="folder"
                             name="folder"
-                            value="/media/tv"
+                            value=""
+                            placeholder="Välj mapp..."
                             readonly
                         >
                         <button type="button" id="browse-btn">Bläddra...</button>
@@ -60,18 +61,36 @@
                 </div>
                 <p id="progress-text">Förbereder...</p>
             </section>
-
-            <section id="downloads-section">
-                <h2>Tidigare nedladdningar</h2>
-                <ul id="downloads-list">
-                    <li class="empty">Inga nedladdningar än</li>
-                </ul>
-            </section>
         </main>
 
         <footer>
             <p>SVTPlay-dl Web GUI v0.1.0</p>
         </footer>
+    </div>
+
+    <!-- Folder picker modal -->
+    <div id="folder-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Välj mapp</h2>
+                <button type="button" class="close-btn" id="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="breadcrumb" id="breadcrumb">
+                    <span class="breadcrumb-item" data-path="">Rot</span>
+                </div>
+                <ul class="folder-list" id="folder-list">
+                    <li>Laddar...</li>
+                </ul>
+                <div class="new-folder">
+                    <input type="text" id="new-folder-name" placeholder="Ny mapp...">
+                    <button type="button" id="create-folder-btn">Skapa</button>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" id="select-folder-btn" class="primary">Välj denna mapp</button>
+            </div>
+        </div>
     </div>
 
     <script src="/static/app.js"></script>
