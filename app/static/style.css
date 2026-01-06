@@ -1,0 +1,157 @@
+/* SVTPlay-dl Web GUI - Styles */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+    background-color: #1a1a2e;
+    color: #eee;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+header h1 {
+    color: #4cc9f0;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    color: #888;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+input[type="url"],
+input[type="text"],
+select {
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 1rem;
+    border: 2px solid #333;
+    border-radius: 8px;
+    background-color: #16213e;
+    color: #eee;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #4cc9f0;
+}
+
+.folder-picker {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.folder-picker input {
+    flex: 1;
+}
+
+button {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#download-btn {
+    width: 100%;
+    background-color: #4cc9f0;
+    color: #1a1a2e;
+    font-weight: 600;
+}
+
+#download-btn:hover {
+    background-color: #3db8df;
+}
+
+#browse-btn {
+    background-color: #333;
+    color: #eee;
+}
+
+#browse-btn:hover {
+    background-color: #444;
+}
+
+.progress-bar {
+    height: 20px;
+    background-color: #16213e;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 1rem 0;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: #4cc9f0;
+    width: 0%;
+    transition: width 0.3s;
+}
+
+#progress-text {
+    text-align: center;
+    color: #888;
+}
+
+section {
+    margin-top: 2rem;
+}
+
+section h2 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: #4cc9f0;
+}
+
+#downloads-list {
+    list-style: none;
+}
+
+#downloads-list li {
+    padding: 0.75rem;
+    background-color: #16213e;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+}
+
+#downloads-list li.empty {
+    color: #666;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+footer {
+    margin-top: 3rem;
+    text-align: center;
+    color: #666;
+    font-size: 0.9rem;
+}

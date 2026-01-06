@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  svtplay-web:
+    build: .
+    container_name: svtplay-web
+    ports:
+      - "8080:8080"
+    volumes:
+      # Mount your media folder - adjust path as needed
+      - /mnt/media:/media/tv
+    environment:
+      - DOWNLOAD_PATH=/media/tv
+      - DEFAULT_QUALITY=best
+      # Uncomment and set for TV4 premium content
+      # - TV4_TOKEN=your-token-here
+    restart: unless-stopped

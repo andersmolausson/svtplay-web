@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVTPlay-dl Web GUI</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SVTPlay-dl Web GUI</h1>
+            <p>Ladda ner program från SVT Play</p>
+        </header>
+
+        <main>
+            <form id="download-form">
+                <div class="form-group">
+                    <label for="url">Program-URL</label>
+                    <input
+                        type="url"
+                        id="url"
+                        name="url"
+                        placeholder="https://www.svtplay.se/video/..."
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="folder">Spara till</label>
+                    <div class="folder-picker">
+                        <input
+                            type="text"
+                            id="folder"
+                            name="folder"
+                            value="/media/tv"
+                            readonly
+                        >
+                        <button type="button" id="browse-btn">Bläddra...</button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="quality">Kvalitet</label>
+                    <select id="quality" name="quality">
+                        <option value="best">Bästa tillgängliga</option>
+                        <option value="1080">1080p</option>
+                        <option value="720">720p</option>
+                        <option value="480">480p</option>
+                    </select>
+                </div>
+
+                <button type="submit" id="download-btn">Ladda ner</button>
+            </form>
+
+            <section id="progress-section" class="hidden">
+                <h2>Nedladdning</h2>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <p id="progress-text">Förbereder...</p>
+            </section>
+
+            <section id="downloads-section">
+                <h2>Tidigare nedladdningar</h2>
+                <ul id="downloads-list">
+                    <li class="empty">Inga nedladdningar än</li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <p>SVTPlay-dl Web GUI v0.1.0</p>
+        </footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
